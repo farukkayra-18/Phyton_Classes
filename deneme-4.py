@@ -3,7 +3,9 @@ ogrenciler = {
     102 : {"ad": "Ali", "dogum_yili": 2006, "notlar": [90, 80, 70]},
     103 : {"ad": "Ayşe", "dogum_yili": 2005, "notlar": [100, 90, 80]}
 }
+number = int(input("Öğrenci numarasını giriniz: "))
+ogrenci = ogrenciler[number]
 
-mesaj = f"101 numaralı {ogrenciler[101]['ad']}'nin yaşı {2026 - ogrenciler[101]['dogum_yili']} dır ve not ortalaması {(sum(ogrenciler[101]['notlar']) / len(ogrenciler[101]['notlar']))} dır."
+mesaj = f"{number} numaralı {ogrenci['ad']}'nin yaşı {2026 - ogrenci['dogum_yili']} dir ve not ortalaması {(sum(ogrenci['notlar']) / len(ogrenci['notlar']))} dır."
 
 print(mesaj)

@@ -26,3 +26,6 @@ sonuc = sayilar.count(4)
 sonuc = isimler.count("Canan")
 
 print(sonuc)
+
+
+
